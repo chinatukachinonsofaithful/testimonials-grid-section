@@ -48,6 +48,10 @@ body{
     box-shadow: 0 1rem 1rem rgba(0, 0, 0, 0.1) ;
 }
 
+.svg{
+    display: none;
+}
+
 .card--header{
     display: flex;
     margin-bottom: 1rem;
@@ -82,7 +86,22 @@ body{
 
     .card:first-child{
         grid-column: span 2;
+        position: relative;
     }
+
+    .card:first-child .card--body{
+        position: relative;
+        z-index: 2;
+    }
+.svg{
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0.5rem;
+    opacity: 0.5;
+    transform: translateX(-50%);
+}
+
     .card:last-child{
         grid-column: 4/5;
         grid-row: 1/3;
